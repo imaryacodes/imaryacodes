@@ -30,12 +30,6 @@ B.Tech Student | Learning DSA & Development
 
 ---
 
-## GitHub Stats
-
-![Arya's GitHub stats](https://github-readme-stats.vercel.app/api?username=imaryacodes\&show_icons=true\&theme=tokyonight)
-
----
-
 ## Featured Repositories
 
 ### Placement-Repo-2026
