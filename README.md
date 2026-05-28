@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi, I'm Arya 👋
 
-<!--
-**imaryacodes/imaryacodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Student | Learning DSA & Development
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+* Currently learning Data Structures & Algorithms
+* Exploring frontend development and GitHub
+* Practicing problem solving regularly
+
+---
+
+## Skills
+
+* C++
+* Java
+* HTML & CSS
+* Git & GitHub
+
+---
+
+## Current Focus
+
+* LeetCode
+* DSA
+* Frontend Basics
+* Open Source Learning
+
+---
+
+## GitHub Stats
+
+![Arya's GitHub stats](https://github-readme-stats.vercel.app/api?username=imaryacodes\&show_icons=true\&theme=tokyonight)
+
+---
+
+## Featured Repositories
+
+### Placement-Repo-2026
+
+Repository for:
+
+* LeetCode solutions
+* DSA notes
+* Placement preparation
+
+### frontend-learning
+
+Frontend learning projects using HTML and CSS.
+
+---
+
+Thanks for visiting my profile!
